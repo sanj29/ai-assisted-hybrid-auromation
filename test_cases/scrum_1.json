@@ -1,0 +1,15 @@
+[
+  {
+    "key": "SCRUM-1",
+    "summary": "User Registration Screen",
+    "description": "As a new patient, I want to create an account by entering my basic details such as name, email, and password, so that I can access the application securely. The registration screen should provide a simple and user-friendly interface with proper input validations and clear error messages. On submitting valid details, the system should create a new user account and securely store the credentials. If there are any issues (e.g., email already exists or invalid input), appropriate error messages should be displayed without exposing sensitive information.",
+    "acceptance_criteria": "Not specified",
+    "issue_type": "Task",
+    "priority": "Medium",
+    "labels": [],
+    "components": [],
+    "story_points": null,
+    "reporter": "Kaushik Parmar",
+    "assignee": ""
+  }
+]

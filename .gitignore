@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Generated test outputs
+artifacts/
+reports/
+screenshots/
+logs/
+.report.json
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+*.swp

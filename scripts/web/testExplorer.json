@@ -1,0 +1,10 @@
+{
+  "testFileGlobs": [
+    "**/__tests__/**/*test.py",
+    "**/tests/**/*test.py"
+  ],
+  "testResultsGlobs": [
+    "**/coverage.xml",
+    "**/coverage.xml.gz"
+  ]
+}

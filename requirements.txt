@@ -1,0 +1,15 @@
+anthropic>=0.30.0
+playwright>=1.44.0
+requests>=2.31.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+pytest>=8.0.0
+pytest-playwright>=0.5.0
+pytest-json-report>=1.5.0
+Jinja2>=3.1.0
+
+# ── Mobile (Appium) ───────────────────────────────────────────────
+Appium-Python-Client>=3.1.0    # Appium driver (UiAutomator2 + XCUITest)
+selenium>=4.18.0               # Selenium base (Appium depends on it)
+pytest-asyncio>=0.23.0         # Async test support
